@@ -4,3 +4,5 @@ export interface Article {
   topic: string;
   publishedAt: string;
 }
+
+export type SortField = "date" | "title";
